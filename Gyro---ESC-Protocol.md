@@ -33,4 +33,4 @@ Byte | Value | Description
 
 
 
-(Sources: information used in this page are mostly taken from [Drew's reverse engineering blog post](http://drewspewsmuse.blogspot.de/2016/06/how-i-hacked-self-balancing-scooter.html))
+(Sources: [Drew's reverse engineering blog post](http://drewspewsmuse.blogspot.de/2016/06/how-i-hacked-self-balancing-scooter.html))
