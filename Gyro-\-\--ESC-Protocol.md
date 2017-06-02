@@ -12,7 +12,7 @@ Byte | Value | Description
 2 | | high byte of speed value
 3 | same as 1 | repeat byte 1
 4 | same as 2 | repeat byte 2
-5 | 0x055 | immobile value (0x055 = activated, 0x0AA = immobile)
+5 | 0x055 | immobile value (0x055 = activated, 0x0AA = immobile)  
 
 (example values for a speed of 1000) TODO
 
