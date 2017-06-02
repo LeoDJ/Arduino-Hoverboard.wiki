@@ -22,8 +22,8 @@ Byte | Value | Description
 0 | 0x100 | Packet header
 1 | 0x088 | low byte of speed value (example for -888)
 2 | 0x0FC | high byte of speed value (example for -888)
-3 | same as 1 | repeat byte 1
-4 | same as 2 | repeat byte 2
+3 | 0x088 | repeat byte 1
+4 | 0x0FC | repeat byte 2
 5 | 0x055 | immobile value (0x055 = activated, 0x0AA = immobile)
 
 ![gyro data frame](https://raw.githubusercontent.com/LeoDJ/Arduino-Hoverboard/master/documentation/gyro_data-frame.png)
